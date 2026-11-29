@@ -72,6 +72,6 @@
 
   <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
   <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: ........ </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ........ </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: ... </tspan><tspan class="val">14</tspan></text>
-  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: .. </tspan><tspan class="val">Active</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ...... </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
+  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: ...... </tspan><tspan class="val">40</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ...... </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
   <text class="mono" x="360" y="438"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
 </svg>
