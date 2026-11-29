@@ -23,30 +23,30 @@
   <line x1="16" y1="40" x2="924" y2="40" stroke="#21262d" stroke-width="1" />
 
   <!-- Left Column: ASCII Portrait (Noaman Ayub) -->
-  <text class="mono ascii" x="34" y="72">              ::::::::::</text>
-  <text class="mono ascii" x="34" y="88">            ::::::::::::::</text>
-  <text class="mono ascii" x="34" y="104">          :::::::::::::::::</text>
-  <text class="mono ascii" x="34" y="120">         :::::::::::::::::::</text>
-  <text class="mono ascii" x="34" y="136">         ::::::: :...,.,::.:</text>
-  <text class="mono ascii" x="34" y="152">                +S#@@#? %   ..</text>
-  <text class="mono ascii" x="34" y="168">        ++*??   *?S#  ;++ #%..</text>
-  <text class="mono ascii" x="34" y="184">         %@#S#** # *;*SS@*# ..</text>
-  <text class="mono ascii" x="34" y="200">        ;#@@@@@#@@@+@#@@#@</text>
-  <text class="mono ascii" x="34" y="216">        ?S@@@@@@@@@@S%@@@SS</text>
-  <text class="mono ascii" x="34" y="232">         ,##*+*,.,  ,:*S%:</text>
-  <text class="mono ascii" x="34" y="248">          +S%@SS#@?%*S:?;</text>
-  <text class="mono ascii" x="34" y="264">           *%#@S,,:%S%*:</text>
-  <text class="mono ascii" x="34" y="280">             ,+,:++;,.</text>
-  <text class="mono ascii" x="34" y="296">          #%@,       *S?   %</text>
-  <text class="mono ascii" x="34" y="312">  ;;;;::@@+.%@@@#%?%%+    :SSS:;;;?;</text>
-  <text class="mono ascii" x="34" y="328">  ###@@@@@@   @@@#S%      SS##%**S?@</text>
-  <text class="mono ascii" x="34" y="344">  ##@@@@@@@   , ..       @@@@@@@@@@@</text>
-  <text class="mono ascii" x="34" y="360">  #S#@@@@@@.  ,,:,       @@@@@@@@@@@</text>
-  <text class="mono ascii" x="34" y="376">  @@@@@@@@@, .          @@@@@@@@@@@@</text>
-  <text class="mono ascii" x="34" y="392">  @@@@@@@@@%    ,     . @@@@@@@@#@@@</text>
-  <text class="mono ascii" x="34" y="408">  @@@@@@@@@@.  ,,     .@@@@@@@@#%@@@</text>
-  <text class="mono ascii" x="34" y="424">  @@@@@@@@@@.  ,,     ,@@@@@@@S%@@@@</text>
-  <text class="mono ascii" x="34" y="440">  @@@@@@@@@@. :.    . @@@@@@@%?@@@@@</text>
+  <text class="mono ascii" x="34" y="72">               ::::::::</text>
+  <text class="mono ascii" x="34" y="88">             :::::::::::</text>
+  <text class="mono ascii" x="34" y="104">            :::::::::::::</text>
+  <text class="mono ascii" x="34" y="120">           :::::::::::::::</text>
+  <text class="mono ascii" x="34" y="136">           ::::::....,::,*</text>
+  <text class="mono ascii" x="34" y="152">                ;%###%?%   .</text>
+  <text class="mono ascii" x="34" y="168">          ;S?%#  *%+  ++?  .</text>
+  <text class="mono ascii" x="34" y="184">          *##@%*?#%**S#@*  .</text>
+  <text class="mono ascii" x="34" y="200">          ; @@@@%@@+@@@#%</text>
+  <text class="mono ascii" x="34" y="216">           #@@@@@@@@@S@S*</text>
+  <text class="mono ascii" x="34" y="232">            #@:::.,..;S*</text>
+  <text class="mono ascii" x="34" y="248">            ,%#@@##*#*;;</text>
+  <text class="mono ascii" x="34" y="264">             .*@+ :??+</text>
+  <text class="mono ascii" x="34" y="280">             ; ., .,  :</text>
+  <text class="mono ascii" x="34" y="296">              @+;:;;S#::</text>
+  <text class="mono ascii" x="34" y="312">          @@@:;@@@#?;:::%@#S</text>
+  <text class="mono ascii" x="34" y="328">       @@@@@@::;:;::::::#S##*%@</text>
+  <text class="mono ascii" x="34" y="344">      ##@@@@@::::,,::::@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="360">    @@@@@@@@@;::.,:::::@@@@#@@@@@@</text>
+  <text class="mono ascii" x="34" y="376">   @@@@@@@@@@:::::::::;@@@@@@#@@@@@</text>
+  <text class="mono ascii" x="34" y="392">  @@@@@@@@@@@@;::,:.:.@@@@@@S@@@@@@@</text>
+  <text class="mono ascii" x="34" y="408">  @@@@@@@@@@@@:::::::,@@@@@#S@@@@@@@</text>
+  <text class="mono ascii" x="34" y="424"> @@@@@@@@@@@@@:;.::::@@@@@@S@@@@@@S@@</text>
+  <text class="mono ascii" x="34" y="440"> @@@@@@@@@@@@@:,:::::@@@@@%@@@@@@#@#@</text>
 
   <!-- Right Column: Neofetch System & Profile Specs -->
   <text class="mono" x="360" y="72"><tspan class="user">noaman</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
@@ -71,6 +71,6 @@
 
   <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
   <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: .......... </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ... </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: .. </tspan><tspan class="val">14</tspan></text>
-  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: ........ </tspan><tspan class="val">35</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .. </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
+  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: .... </tspan><tspan class="val">Active</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .. </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
   <text class="mono" x="360" y="438"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
 </svg>
