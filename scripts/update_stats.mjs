@@ -87,9 +87,17 @@ async function main() {
   const dotsPrimary = dotPad(37, 'Primary: '.length + 1, topLangs.length)
   const line2 = `  <text id="stat-line-2" class="mono" x="360" y="402"><tspan class="key">Commits</tspan><tspan class="dots">: ${dotsCommits} </tspan><tspan class="val">${escapeXml(commitsStr)}</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ${dotsPrimary} </tspan><tspan class="green">${escapeXml(topLangs)}</tspan></text>`
 
-  let svg = fs.readFileSync(SVG_PATH, 'utf8')
-  svg = svg.replace(/^.*id="stat-line-2".*$/m, line2)
-  fs.writeFileSync(SVG_PATH, svg, 'utf8')
+  const oldSvg = fs.readFileSync(SVG_PATH, 'utf8')
+  const newSvg = oldSvg.replace(/^.*id="stat-line-2".*$/m, line2)
+  if (newSvg !== oldSvg) {
+    fs.writeFileSync(SVG_PATH, newSvg, 'utf8')
+    const readmePath = path.resolve(process.cwd(), 'README.md')
+    if (fs.existsSync(readmePath)) {
+      const readme = fs.readFileSync(readmePath, 'utf8')
+      const bumped = readme.replace(/\.\/neofetch\.svg(\?v=\d+)?/, `./neofetch.svg?v=${Math.floor(Date.now() / 1000)}`)
+      fs.writeFileSync(readmePath, bumped, 'utf8')
+    }
+  }
   console.log(`Updated neofetch.svg: commits=${commitsStr}, langs=${topLangs}`)
 }
 
