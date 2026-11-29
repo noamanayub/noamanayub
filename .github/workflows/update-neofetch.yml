@@ -1,0 +1,41 @@
+name: Update Neofetch Profile Stats
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'neofetch.svg'
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Update neofetch.svg stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update_stats.mjs
+
+      - name: Commit and push updated SVG
+        run: |
+          git config user.name "noamanayub"
+          git config user.email "154716287+noamanayub@users.noreply.github.com"
+          if ! git diff --quiet neofetch.svg; then
+            git add neofetch.svg
+            git commit -m "Update live GitHub stats in neofetch.svg"
+            git push
+          fi

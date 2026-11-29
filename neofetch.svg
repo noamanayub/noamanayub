@@ -22,32 +22,31 @@
   <text class="mono sec" x="24" y="28">noamanayub / README.md</text>
   <line x1="16" y1="40" x2="924" y2="40" stroke="#21262d" stroke-width="1" />
 
-  <!-- Left Column: ASCII Portrait -->
-  <text class="mono ascii" x="34" y="72">          g@M%@%%@M%w,.</text>
-  <text class="mono ascii" x="34" y="88">       ,M+`|`*%gNM=]mM%g||%N,</text>
-  <text class="mono ascii" x="34" y="104">     p!` `  '|`'''  '''||jhlj%w</text>
-  <text class="mono ascii" x="34" y="120">    .@L   ,,          `'|`[j%M]%M</text>
-  <text class="mono ascii" x="34" y="136">   ]j` ..,wp@pw,            `|%Wg</text>
-  <text class="mono ascii" x="34" y="152">  /(|||000000000pp.          |||||</text>
-  <text class="mono ascii" x="34" y="168">   ]0000000000000p'</text>
-  <text class="mono ascii" x="34" y="184">  :]%%0000%%%%%%k%h  '*||mkr    *</text>
-  <text class="mono ascii" x="34" y="200"> ,j%M`    |jkk'   ~nrn=|i</text>
-  <text class="mono ascii" x="34" y="216"> ! jrr+^'          '`! L'':!</text>
-  <text class="mono ascii" x="34" y="232">  j lp;.. ,/ 00   ,;\nmy "  ,~</text>
-  <text class="mono ascii" x="34" y="248"> i r 0000mmHM 0000 `^+**M+,p ;,</text>
-  <text class="mono ascii" x="34" y="264"> | ]0000HHH]g@M%%%%H,jmgpmb%  j</text>
-  <text class="mono ascii" x="34" y="280"> ;%%%%%k@[,.n|;,;j%%k|%k%%', [</text>
-  <text class="mono ascii" x="34" y="296"> H|%%k%%%j%k||,;;j:!!'|%ij)]@</text>
-  <text class="mono ascii" x="34" y="312"> "djjmkL,"])[...,wwxw;|#kjk`</text>
-  <text class="mono ascii" x="34" y="328">   %;%k%%%%%M%M|%%jkkii||||[</text>
-  <text class="mono ascii" x="34" y="344">     kjj%%kkkl|||||||%%%%'</text>
-  <text class="mono ascii" x="34" y="360">      ]j=%H@@b%%kkmk%i|!,[</text>
-  <text class="mono ascii" x="34" y="376">       @p|j%%%%jkk|||j+':j[</text>
-  <text class="mono ascii" x="34" y="392">       ]000g|`         ,;j%k</text>
-  <text class="mono ascii" x="34" y="408">       00000mgmp;.....,;jj%%k</text>
-  <text class="mono ascii" x="34" y="424">       00000000%%kgki!|jjjj%k%@</text>
-  <text class="mono ascii" x="34" y="440">  .^[` '%000#%%b%k(illijkjj%%%% ; `.</text>
-  <text class="mono ascii" x="34" y="456">  ={`   %0#%M%%@gkilljjj%kk%".</text>
+  <!-- Left Column: ASCII Portrait (Noaman Ayub) -->
+  <text class="mono ascii" x="34" y="72">              :::::::::.</text>
+  <text class="mono ascii" x="34" y="88">            ::::::::::::::</text>
+  <text class="mono ascii" x="34" y="104">          ::::::::::::::::::</text>
+  <text class="mono ascii" x="34" y="120">         :::::::::::::::::::</text>
+  <text class="mono ascii" x="34" y="136">         ::::::::..,,,.,.::.</text>
+  <text class="mono ascii" x="34" y="152">          .    ,;?%?*+;;+.  ..</text>
+  <text class="mono ascii" x="34" y="168">        .+;+; .:;?*+,.;;;:::..</text>
+  <text class="mono ascii" x="34" y="184">        ,?S%?;*+*S;*;;??%%*:..</text>
+  <text class="mono ascii" x="34" y="200">        +#@@##SS@@#?SSSSS%*</text>
+  <text class="mono ascii" x="34" y="216">        %%@@@#S@@@#S%?S#S?*</text>
+  <text class="mono ascii" x="34" y="232">         :##*+*;,;,.,;*S%:</text>
+  <text class="mono ascii" x="34" y="248">         .+S?#%SSS%?+?+?:</text>
+  <text class="mono ascii" x="34" y="264">           ;*S#%;;;?S%*: ,</text>
+  <text class="mono ascii" x="34" y="280">             ,:;:;;::.</text>
+  <text class="mono ascii" x="34" y="296">          ++#+       ;*+  ,</text>
+  <text class="mono ascii" x="34" y="312">  ;;;;;*%@* *@@S%??%?:    ;SS*;;;;+;</text>
+  <text class="mono ascii" x="34" y="328">  @@@#@@@@%  .?S?%*+      %#SSS?*SS@</text>
+  <text class="mono ascii" x="34" y="344">  ###@@@@@@              %@@#####@@@</text>
+  <text class="mono ascii" x="34" y="360">  #S@@@@@@@,   ,,,      :@@@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="376">  @@@@@@@@@;    .,      #@@@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="392">  @@@@@@@@@*    :     .+@@@@@@@@#@@@</text>
+  <text class="mono ascii" x="34" y="408">  @@@@@@@@@S.  ,,     .@@@@@@@@SS@@@</text>
+  <text class="mono ascii" x="34" y="424">  @@@@@@@@@@   :.     +@@@@@@@S%@@@@</text>
+  <text class="mono ascii" x="34" y="440">  @@@@@@@@@@: ,.      @@@@@@@#%@@@@@</text>
 
   <!-- Right Column: Neofetch System & Profile Specs -->
   <text class="mono" x="360" y="72"><tspan class="user">noaman</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
@@ -71,7 +70,7 @@
   <text class="mono" x="360" y="358"><tspan class="key">GitHub</tspan><tspan class="dots">: ....................... </tspan><tspan class="blue">github.com/noamanayub</tspan></text>
 
   <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
-  <text class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: ............ </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ... </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: .. </tspan><tspan class="val">14</tspan></text>
-  <text class="mono" x="360" y="420"><tspan class="key">Joined</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Dec 2023</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .. </tspan><tspan class="green">Python, C, TS</tspan></text>
+  <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: .......... </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ... </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: .. </tspan><tspan class="val">14</tspan></text>
+  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: .... </tspan><tspan class="val">Active</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .... </tspan><tspan class="green">Python, C, CSS</tspan></text>
   <text class="mono" x="360" y="438"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
 </svg>
