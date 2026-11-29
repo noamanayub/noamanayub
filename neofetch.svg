@@ -49,29 +49,29 @@
   <text class="mono ascii" x="34" y="432">S@@@;@@@@@@@@@@@:::@@@@*@@@@@##;@@@@#S</text>
   <text class="mono ascii" x="34" y="448">S@@S:@@@@@@@@@@@;:;@@@;@@@@@@##,@@@@@S</text>
 
-  <!-- Right Column: Neofetch System & Profile Specs -->
-  <text class="mono" x="360" y="72"><tspan class="user">noaman</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
+  <!-- Right Column: Neofetch System & Profile Specs (Exact 58-col alignment) -->
+  <text class="mono" x="360" y="72"><tspan class="user">noamanayub</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
   <text class="mono sec" x="360" y="88">----------------------------------------------------------</text>
 
-  <text class="mono" x="360" y="108"><tspan class="key">OS</tspan><tspan class="dots">: ......................... </tspan><tspan class="val">Windows / Linux / ShadowOS</tspan></text>
-  <text class="mono" x="360" y="126"><tspan class="key">Host</tspan><tspan class="dots">: .................... </tspan><tspan class="val">AriseAbility (Founder &amp; CEO)</tspan></text>
-  <text class="mono" x="360" y="144"><tspan class="key">Role</tspan><tspan class="dots">: .................. </tspan><tspan class="val">IT Director @ Multiomics</tspan></text>
-  <text class="mono" x="360" y="162"><tspan class="key">Location</tspan><tspan class="dots">: ....................... </tspan><tspan class="val">Multan, Pakistan</tspan></text>
-  <text class="mono" x="360" y="180"><tspan class="key">Kernel</tspan><tspan class="dots">: ...... </tspan><tspan class="val">Applied AI, Robotics, Systems Design</tspan></text>
+  <text class="mono" x="360" y="108"><tspan class="key">OS</tspan><tspan class="dots">: ........................... </tspan><tspan class="val">Windows / Linux / ShadowOS</tspan></text>
+  <text class="mono" x="360" y="126"><tspan class="key">Host</tspan><tspan class="dots">: ....................... </tspan><tspan class="val">AriseAbility (Founder &amp; CEO)</tspan></text>
+  <text class="mono" x="360" y="144"><tspan class="key">Role</tspan><tspan class="dots">: ........................... </tspan><tspan class="val">IT Director @ Multiomics</tspan></text>
+  <text class="mono" x="360" y="162"><tspan class="key">Location</tspan><tspan class="dots">: ............................... </tspan><tspan class="val">Multan, Pakistan</tspan></text>
+  <text class="mono" x="360" y="180"><tspan class="key">Kernel</tspan><tspan class="dots">: ............. </tspan><tspan class="val">Applied AI, Robotics, Systems Design</tspan></text>
 
-  <text class="mono" x="360" y="206"><tspan class="key">Languages.Code</tspan><tspan class="dots">: ... </tspan><tspan class="val">Python, C, Java, TypeScript, JS</tspan></text>
-  <text class="mono" x="360" y="224"><tspan class="key">Languages.Web</tspan><tspan class="dots">: .. </tspan><tspan class="val">React, Next.js, Django, Flask, CSS</tspan></text>
-  <text class="mono" x="360" y="242"><tspan class="key">AI.Stack</tspan><tspan class="dots">: .... </tspan><tspan class="val">PyTorch, TensorFlow, scikit-learn, RAG</tspan></text>
-  <text class="mono" x="360" y="260"><tspan class="key">Focus</tspan><tspan class="dots">: ..... </tspan><tspan class="val">Healthcare AI, OS Dev, UI/UX Systems</tspan></text>
+  <text class="mono" x="360" y="206"><tspan class="key">Languages.Code</tspan><tspan class="dots">: .......... </tspan><tspan class="val">Python, C, Java, TypeScript, JS</tspan></text>
+  <text class="mono" x="360" y="224"><tspan class="key">Languages.Web</tspan><tspan class="dots">: ........ </tspan><tspan class="val">React, Next.js, Django, Flask, CSS</tspan></text>
+  <text class="mono" x="360" y="242"><tspan class="key">AI.Stack</tspan><tspan class="dots">: ......... </tspan><tspan class="val">PyTorch, TensorFlow, scikit-learn, RAG</tspan></text>
+  <text class="mono" x="360" y="260"><tspan class="key">Focus</tspan><tspan class="dots">: .............. </tspan><tspan class="val">Healthcare AI, OS Dev, UI/UX Systems</tspan></text>
 
   <text class="mono sec" x="360" y="286">-- Contact -----------------------------------------------</text>
-  <text class="mono" x="360" y="304"><tspan class="key">LinkedIn</tspan><tspan class="dots">: .................. </tspan><tspan class="blue">linkedin.com/in/noamanayub</tspan></text>
-  <text class="mono" x="360" y="322"><tspan class="key">Portfolio</tspan><tspan class="dots">: ................. </tspan><tspan class="blue">noamanayub.netlify.app</tspan></text>
-  <text class="mono" x="360" y="340"><tspan class="key">Company</tspan><tspan class="dots">: ............................ </tspan><tspan class="blue">ariseability.org</tspan></text>
-  <text class="mono" x="360" y="358"><tspan class="key">GitHub</tspan><tspan class="dots">: ....................... </tspan><tspan class="blue">github.com/noamanayub</tspan></text>
+  <text class="mono" x="360" y="304"><tspan class="key">LinkedIn</tspan><tspan class="dots">: ..................... </tspan><tspan class="blue">linkedin.com/in/noamanayub</tspan></text>
+  <text class="mono" x="360" y="322"><tspan class="key">Portfolio</tspan><tspan class="dots">: ........................ </tspan><tspan class="blue">noamanayub.netlify.app</tspan></text>
+  <text class="mono" x="360" y="340"><tspan class="key">Company</tspan><tspan class="dots">: ................................ </tspan><tspan class="blue">ariseability.org</tspan></text>
+  <text class="mono" x="360" y="358"><tspan class="key">GitHub</tspan><tspan class="dots">: ............................ </tspan><tspan class="blue">github.com/noamanayub</tspan></text>
 
   <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
-  <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: .......... </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ... </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: .. </tspan><tspan class="val">14</tspan></text>
-  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: .... </tspan><tspan class="val">Active</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .. </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
+  <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: ........ </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ........ </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: ... </tspan><tspan class="val">14</tspan></text>
+  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: .. </tspan><tspan class="val">Active</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ...... </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
   <text class="mono" x="360" y="438"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
 </svg>
