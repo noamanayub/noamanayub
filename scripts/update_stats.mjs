@@ -81,27 +81,16 @@ async function main() {
     .join(', ') || 'Python, C, TS'
 
   const commits = await fetchTotalCommits()
-
-  const reposStr = totalRepos.toLocaleString('en-US')
-  const starsStr = totalStars.toLocaleString('en-US')
-  const followersStr = totalFollowers.toLocaleString('en-US')
-  const commitsStr = commits !== null ? commits.toLocaleString('en-US') : 'Active'
-
-  const dotsRepos = dotPad(18, 'Repos: '.length + 1, reposStr.length)
-  const dotsStars = dotPad(17, 'Stars: '.length + 1, starsStr.length)
-  const dotsFollowers = dotPad(17, 'Followers: '.length + 1, followersStr.length)
-
-  const line1 = `  <text id="stat-line-1" class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: ${dotsRepos} </tspan><tspan class="val">${escapeXml(reposStr)}</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ${dotsStars} </tspan><tspan class="val">${escapeXml(starsStr)}</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: ${dotsFollowers} </tspan><tspan class="val">${escapeXml(followersStr)}</tspan></text>`
+  const commitsStr = commits !== null ? commits.toLocaleString('en-US') : '40'
 
   const dotsCommits = dotPad(18, 'Commits: '.length + 1, commitsStr.length)
   const dotsPrimary = dotPad(37, 'Primary: '.length + 1, topLangs.length)
-  const line2 = `  <text id="stat-line-2" class="mono" x="360" y="420"><tspan class="key">Commits</tspan><tspan class="dots">: ${dotsCommits} </tspan><tspan class="val">${escapeXml(commitsStr)}</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ${dotsPrimary} </tspan><tspan class="green">${escapeXml(topLangs)}</tspan></text>`
+  const line2 = `  <text id="stat-line-2" class="mono" x="360" y="402"><tspan class="key">Commits</tspan><tspan class="dots">: ${dotsCommits} </tspan><tspan class="val">${escapeXml(commitsStr)}</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ${dotsPrimary} </tspan><tspan class="green">${escapeXml(topLangs)}</tspan></text>`
 
   let svg = fs.readFileSync(SVG_PATH, 'utf8')
-  svg = svg.replace(/^.*id="stat-line-1".*$/m, line1)
   svg = svg.replace(/^.*id="stat-line-2".*$/m, line2)
   fs.writeFileSync(SVG_PATH, svg, 'utf8')
-  console.log(`Updated neofetch.svg: repos=${reposStr}, stars=${starsStr}, followers=${followersStr}, commits=${commitsStr}, langs=${topLangs}`)
+  console.log(`Updated neofetch.svg: commits=${commitsStr}, langs=${topLangs}`)
 }
 
 main().catch((err) => {
