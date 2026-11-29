@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; white-space: pre; }
+      .ascii { fill: #c9d1d9; font-size: 12.5px; }
+      .user { fill: #ffa657; font-weight: 700; }
+      .at { fill: #8b949e; }
+      .host { fill: #79c0ff; font-weight: 700; }
+      .key { fill: #ffa657; font-weight: 600; }
+      .dots { fill: #484f58; }
+      .val { fill: #e6edf3; }
+      .green { fill: #3fb950; font-weight: 600; }
+      .blue { fill: #79c0ff; }
+      .sec { fill: #8b949e; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="938" height="468" rx="12" />
+
+  <!-- Window Title Bar -->
+  <text class="mono sec" x="24" y="28">noamanayub / README.md</text>
+  <line x1="16" y1="40" x2="924" y2="40" stroke="#21262d" stroke-width="1" />
+
+  <!-- Left Column: ASCII Portrait -->
+  <text class="mono ascii" x="34" y="72">          g@M%@%%@M%w,.</text>
+  <text class="mono ascii" x="34" y="88">       ,M+`|`*%gNM=]mM%g||%N,</text>
+  <text class="mono ascii" x="34" y="104">     p!` `  '|`'''  '''||jhlj%w</text>
+  <text class="mono ascii" x="34" y="120">    .@L   ,,          `'|`[j%M]%M</text>
+  <text class="mono ascii" x="34" y="136">   ]j` ..,wp@pw,            `|%Wg</text>
+  <text class="mono ascii" x="34" y="152">  /(|||000000000pp.          |||||</text>
+  <text class="mono ascii" x="34" y="168">   ]0000000000000p'</text>
+  <text class="mono ascii" x="34" y="184">  :]%%0000%%%%%%k%h  '*||mkr    *</text>
+  <text class="mono ascii" x="34" y="200"> ,j%M`    |jkk'   ~nrn=|i</text>
+  <text class="mono ascii" x="34" y="216"> ! jrr+^'          '`! L'':!</text>
+  <text class="mono ascii" x="34" y="232">  j lp;.. ,/ 00   ,;\nmy "  ,~</text>
+  <text class="mono ascii" x="34" y="248"> i r 0000mmHM 0000 `^+**M+,p ;,</text>
+  <text class="mono ascii" x="34" y="264"> | ]0000HHH]g@M%%%%H,jmgpmb%  j</text>
+  <text class="mono ascii" x="34" y="280"> ;%%%%%k@[,.n|;,;j%%k|%k%%', [</text>
+  <text class="mono ascii" x="34" y="296"> H|%%k%%%j%k||,;;j:!!'|%ij)]@</text>
+  <text class="mono ascii" x="34" y="312"> "djjmkL,"])[...,wwxw;|#kjk`</text>
+  <text class="mono ascii" x="34" y="328">   %;%k%%%%%M%M|%%jkkii||||[</text>
+  <text class="mono ascii" x="34" y="344">     kjj%%kkkl|||||||%%%%'</text>
+  <text class="mono ascii" x="34" y="360">      ]j=%H@@b%%kkmk%i|!,[</text>
+  <text class="mono ascii" x="34" y="376">       @p|j%%%%jkk|||j+':j[</text>
+  <text class="mono ascii" x="34" y="392">       ]000g|`         ,;j%k</text>
+  <text class="mono ascii" x="34" y="408">       00000mgmp;.....,;jj%%k</text>
+  <text class="mono ascii" x="34" y="424">       00000000%%kgki!|jjjj%k%@</text>
+  <text class="mono ascii" x="34" y="440">  .^[` '%000#%%b%k(illijkjj%%%% ; `.</text>
+  <text class="mono ascii" x="34" y="456">  ={`   %0#%M%%@gkilljjj%kk%".</text>
+
+  <!-- Right Column: Neofetch System & Profile Specs -->
+  <text class="mono" x="360" y="72"><tspan class="user">noaman</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
+  <text class="mono sec" x="360" y="88">----------------------------------------------------------</text>
+
+  <text class="mono" x="360" y="108"><tspan class="key">OS</tspan><tspan class="dots">: ......................... </tspan><tspan class="val">Windows / Linux / ShadowOS</tspan></text>
+  <text class="mono" x="360" y="126"><tspan class="key">Host</tspan><tspan class="dots">: .................... </tspan><tspan class="val">AriseAbility (Founder &amp; CEO)</tspan></text>
+  <text class="mono" x="360" y="144"><tspan class="key">Role</tspan><tspan class="dots">: .................. </tspan><tspan class="val">IT Director @ Multiomics</tspan></text>
+  <text class="mono" x="360" y="162"><tspan class="key">Location</tspan><tspan class="dots">: ....................... </tspan><tspan class="val">Multan, Pakistan</tspan></text>
+  <text class="mono" x="360" y="180"><tspan class="key">Kernel</tspan><tspan class="dots">: ...... </tspan><tspan class="val">Applied AI, Robotics, Systems Design</tspan></text>
+
+  <text class="mono" x="360" y="206"><tspan class="key">Languages.Code</tspan><tspan class="dots">: ... </tspan><tspan class="val">Python, C, Java, TypeScript, JS</tspan></text>
+  <text class="mono" x="360" y="224"><tspan class="key">Languages.Web</tspan><tspan class="dots">: .. </tspan><tspan class="val">React, Next.js, Django, Flask, CSS</tspan></text>
+  <text class="mono" x="360" y="242"><tspan class="key">AI.Stack</tspan><tspan class="dots">: .... </tspan><tspan class="val">PyTorch, TensorFlow, scikit-learn, RAG</tspan></text>
+  <text class="mono" x="360" y="260"><tspan class="key">Focus</tspan><tspan class="dots">: ..... </tspan><tspan class="val">Healthcare AI, OS Dev, UI/UX Systems</tspan></text>
+
+  <text class="mono sec" x="360" y="286">-- Contact -----------------------------------------------</text>
+  <text class="mono" x="360" y="304"><tspan class="key">LinkedIn</tspan><tspan class="dots">: .................. </tspan><tspan class="blue">linkedin.com/in/noamanayub</tspan></text>
+  <text class="mono" x="360" y="322"><tspan class="key">Portfolio</tspan><tspan class="dots">: ................. </tspan><tspan class="blue">noamanayub.netlify.app</tspan></text>
+  <text class="mono" x="360" y="340"><tspan class="key">Company</tspan><tspan class="dots">: ............................ </tspan><tspan class="blue">ariseability.org</tspan></text>
+  <text class="mono" x="360" y="358"><tspan class="key">GitHub</tspan><tspan class="dots">: ....................... </tspan><tspan class="blue">github.com/noamanayub</tspan></text>
+
+  <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
+  <text class="mono" x="360" y="402"><tspan class="key">Repos</tspan><tspan class="dots">: ............ </tspan><tspan class="val">11</tspan><tspan class="dots"> | </tspan><tspan class="key">Stars</tspan><tspan class="dots">: ... </tspan><tspan class="val">8</tspan><tspan class="dots"> | </tspan><tspan class="key">Followers</tspan><tspan class="dots">: .. </tspan><tspan class="val">14</tspan></text>
+  <text class="mono" x="360" y="420"><tspan class="key">Joined</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Dec 2023</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: .. </tspan><tspan class="green">Python, C, TS</tspan></text>
+  <text class="mono" x="360" y="438"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
+</svg>

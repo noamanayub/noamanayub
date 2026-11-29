@@ -1,37 +1,23 @@
-# 💫 About Me
-👋 Hello! I'm **Noaman Ayub**
+<div align="center">
+  <img src="./neofetch.svg" alt="Noaman Ayub Neofetch Terminal Profile" width="100%" />
+</div>
 
-​I believe that powerful technology requires compelling design.
+<br />
 
-​With a background in Applied AI, Robotics, and IT Management, I bring a unique dual perspective to every project: I understand the complex logic required to make systems work, and the visual storytelling required to make people care.
+<div align="center">
+  <a href="https://www.linkedin.com/in/noamanayub">LinkedIn</a> |
+  <a href="https://noamanayub.netlify.app/">Portfolio</a> |
+  <a href="https://ariseability.org/">AriseAbility</a> |
+  <a href="https://github.com/noamanayub?tab=repositories">Repositories</a>
+</div>
 
-​Currently serving as IT Director at Multiomics, I manage the technical architecture for global research initiatives while ensuring our digital footprint is visually distinct and user-friendly. Whether it's training an AI model for healthcare applications or designing the interface it lives on, I focus on precision and impact.
+<br />
 
-What I bring to the table:
-• Technical Depth: Expertise in AI, Robotics, and Code.
-• Creative Vision: Professional visual design and branding.
-• ​Leadership: Experience founding and directing tech organizations like Arise Ability.
+### Featured Systems
 
-​Let's connect to discuss how AI and design can transform your industry.
-
-## 💻 Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-
-### 🤖 AI & ML Libraries
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
----
-
-### ✨ Thanks for visiting my profile!
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| **[ShadowOS](https://github.com/noamanayub/ShadowOS)** | C, x86_64 Assembly | Custom 64-bit operating system with hybrid kernel, memory management, drivers, and GUI taskbar |
+| **[StudyMind](https://github.com/noamanayub/StudyMind)** | React, Express, pgvector, FastAPI | Personal learning workspace with an AI study agent and book companion |
+| **[AI Skin Cancer Wrapper](https://github.com/noamanayub/AI_SkinCancer_Detection_Classification_Segmentation)** | Python, CNN, Jupyter | Explainable AI framework for automated skin cancer segmentation and classification |
+| **[VoidTrace Intelligent](https://github.com/noamanayub/voidtrace)** | Next.js, Electron, TypeScript, Ollama | Desktop and web multi-model AI workspace with local OCR, RAG pipeline, and live PDF export |
