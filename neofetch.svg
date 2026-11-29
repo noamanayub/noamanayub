@@ -23,30 +23,30 @@
   <line x1="16" y1="40" x2="924" y2="40" stroke="#21262d" stroke-width="1" />
 
   <!-- Left Column: ASCII Portrait (Noaman Ayub) -->
-  <text class="mono ascii" x="34" y="72">              :::::::::.</text>
+  <text class="mono ascii" x="34" y="72">              ::::::::::</text>
   <text class="mono ascii" x="34" y="88">            ::::::::::::::</text>
-  <text class="mono ascii" x="34" y="104">          ::::::::::::::::::</text>
+  <text class="mono ascii" x="34" y="104">          :::::::::::::::::</text>
   <text class="mono ascii" x="34" y="120">         :::::::::::::::::::</text>
-  <text class="mono ascii" x="34" y="136">         ::::::::..,,,.,.::.</text>
-  <text class="mono ascii" x="34" y="152">          .    ,;?%?*+;;+.  ..</text>
-  <text class="mono ascii" x="34" y="168">        .+;+; .:;?*+,.;;;:::..</text>
-  <text class="mono ascii" x="34" y="184">        ,?S%?;*+*S;*;;??%%*:..</text>
-  <text class="mono ascii" x="34" y="200">        +#@@##SS@@#?SSSSS%*</text>
-  <text class="mono ascii" x="34" y="216">        %%@@@#S@@@#S%?S#S?*</text>
-  <text class="mono ascii" x="34" y="232">         :##*+*;,;,.,;*S%:</text>
-  <text class="mono ascii" x="34" y="248">         .+S?#%SSS%?+?+?:</text>
-  <text class="mono ascii" x="34" y="264">           ;*S#%;;;?S%*: ,</text>
-  <text class="mono ascii" x="34" y="280">             ,:;:;;::.</text>
-  <text class="mono ascii" x="34" y="296">          ++#+       ;*+  ,</text>
-  <text class="mono ascii" x="34" y="312">  ;;;;;*%@* *@@S%??%?:    ;SS*;;;;+;</text>
-  <text class="mono ascii" x="34" y="328">  @@@#@@@@%  .?S?%*+      %#SSS?*SS@</text>
-  <text class="mono ascii" x="34" y="344">  ###@@@@@@              %@@#####@@@</text>
-  <text class="mono ascii" x="34" y="360">  #S@@@@@@@,   ,,,      :@@@@@@@@@@@</text>
-  <text class="mono ascii" x="34" y="376">  @@@@@@@@@;    .,      #@@@@@@@@@@@</text>
-  <text class="mono ascii" x="34" y="392">  @@@@@@@@@*    :     .+@@@@@@@@#@@@</text>
-  <text class="mono ascii" x="34" y="408">  @@@@@@@@@S.  ,,     .@@@@@@@@SS@@@</text>
-  <text class="mono ascii" x="34" y="424">  @@@@@@@@@@   :.     +@@@@@@@S%@@@@</text>
-  <text class="mono ascii" x="34" y="440">  @@@@@@@@@@: ,.      @@@@@@@#%@@@@@</text>
+  <text class="mono ascii" x="34" y="136">         ::::::: :...,.,::.:</text>
+  <text class="mono ascii" x="34" y="152">                +S#@@#? %   ..</text>
+  <text class="mono ascii" x="34" y="168">        ++*??   *?S#  ;++ #%..</text>
+  <text class="mono ascii" x="34" y="184">         %@#S#** # *;*SS@*# ..</text>
+  <text class="mono ascii" x="34" y="200">        ;#@@@@@#@@@+@#@@#@</text>
+  <text class="mono ascii" x="34" y="216">        ?S@@@@@@@@@@S%@@@SS</text>
+  <text class="mono ascii" x="34" y="232">         ,##*+*,.,  ,:*S%:</text>
+  <text class="mono ascii" x="34" y="248">          +S%@SS#@?%*S:?;</text>
+  <text class="mono ascii" x="34" y="264">           *%#@S,,:%S%*:</text>
+  <text class="mono ascii" x="34" y="280">             ,+,:++;,.</text>
+  <text class="mono ascii" x="34" y="296">          #%@,       *S?   %</text>
+  <text class="mono ascii" x="34" y="312">  ;;;;::@@+.%@@@#%?%%+    :SSS:;;;?;</text>
+  <text class="mono ascii" x="34" y="328">  ###@@@@@@   @@@#S%      SS##%**S?@</text>
+  <text class="mono ascii" x="34" y="344">  ##@@@@@@@   , ..       @@@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="360">  #S#@@@@@@.  ,,:,       @@@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="376">  @@@@@@@@@, .          @@@@@@@@@@@@</text>
+  <text class="mono ascii" x="34" y="392">  @@@@@@@@@%    ,     . @@@@@@@@#@@@</text>
+  <text class="mono ascii" x="34" y="408">  @@@@@@@@@@.  ,,     .@@@@@@@@#%@@@</text>
+  <text class="mono ascii" x="34" y="424">  @@@@@@@@@@.  ,,     ,@@@@@@@S%@@@@</text>
+  <text class="mono ascii" x="34" y="440">  @@@@@@@@@@. :.    . @@@@@@@%?@@@@@</text>
 
   <!-- Right Column: Neofetch System & Profile Specs -->
   <text class="mono" x="360" y="72"><tspan class="user">noaman</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
