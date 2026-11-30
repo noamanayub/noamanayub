@@ -71,6 +71,6 @@
   <text class="mono" x="360" y="358"><tspan class="key">GitHub</tspan><tspan class="dots">: ............................ </tspan><tspan class="blue">github.com/noamanayub</tspan></text>
 
   <text class="mono sec" x="360" y="384">-- GitHub Stats ------------------------------------------</text>
-  <text id="stat-line-2" class="mono" x="360" y="402"><tspan class="key">Commits</tspan><tspan class="dots">: ...... </tspan><tspan class="val">44</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ...... </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
+  <text id="stat-line-2" class="mono" x="360" y="402"><tspan class="key">Commits</tspan><tspan class="dots">: ...... </tspan><tspan class="val">45</tspan><tspan class="dots"> | </tspan><tspan class="key">Primary</tspan><tspan class="dots">: ...... </tspan><tspan class="green">Python, C, JavaScript</tspan></text>
   <text class="mono" x="360" y="420"><tspan class="key">Pinned</tspan><tspan class="dots">: .... </tspan><tspan class="green">ShadowOS, StudyMind, AI_SkinCancer, VoidTrace</tspan></text>
 </svg>
